@@ -28,7 +28,7 @@
 		"dompurify": "^3.4.17",
 		"drizzle-orm": "^0.45.2",
 		"ical.js": "^2.2.1",
-		"jsdom": "^26.0.0",
+		"jsdom": "^31.3.0",
 		"marked": "^15.0.7",
 		"pino": "^9.6.0",
 		"postgres": "^3.4.5",
